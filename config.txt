@@ -6,7 +6,7 @@
 
 // true  = Mode Preview (data contoh, tersimpan di HP/laptop ini saja)
 // false = Mode Asli (data tersimpan di Google Sheets)
-var IS_PREVIEW = true;
+var IS_PREVIEW = false;
 
 // Tempel URL Web App Google Apps Script (berakhiran /exec) di antara tanda kutip
-var GAS_URL = "URL_DEPLOY_GAS_ANDA_DISINI";
+var GAS_URL = "https://script.google.com/macros/s/AKfycbyTGjxE7llNOmzi_NU5L2ssdRC4UP3sfxohpTJlRrkLDOvIDrOcdv2zOgqsavBHOyD3/exec";
